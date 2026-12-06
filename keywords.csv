@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Tropensturm',de,Hazard,#5297f5,#4287d5,1,0.0695839291541778
+'Tropensturm',de,Hazard,#5297f5,#4287d5,1,0.05929635478105113
 'Taifun',de,Hazard,#5287f5,#4287f5,1,0.0528571235119954
 'Hurrikan',de,Hazard,#4287e5,#4287f5,1,0.0359222598293121
 'Wirbelsturm',de,Hazard,#3287e5,#4287f5,1,0.0315640951448387
@@ -12,4 +12,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hurrikan Ozean',de,Causes,#b28765,#b28765,1,0.0009096458268498
 'Zyklon Windgeschwindigkeit',de,Hazard,#32a7f5,#4287c5,1,0.0001672997579887
 'Hurrikan Evakuierung',de,Mitigation,#a227ff,#b237ff,1,0.0001512883761219
-'Medicane',de,Hazard,#3297f5,#4287f5,1,9.977630438219223e-09
+'Medicane',de,Hazard,#3297f5,#4287f5,1,9.977630438219225e-09
