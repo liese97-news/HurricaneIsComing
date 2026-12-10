@@ -11,5 +11,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hurrikan Warnung',de,Mitigation,#b437cf,#b237ff,1,0.0012439238419837
 'Hurrikan Ozean',de,Causes,#b28765,#b28765,1,0.0009096458268498
 'Hurrikan Evakuierung',de,Mitigation,#a227ff,#b237ff,1,0.0001512883761219
-'Zyklon Windgeschwindigkeit',de,Hazard,#32a7f5,#4287c5,1,0.000142204794290395
-'Medicane',de,Hazard,#3297f5,#4287f5,1,9.977630438219225e-09
+'Zyklon Windgeschwindigkeit',de,Hazard,#32a7f5,#4287c5,1,0.0001422047942903
+'Medicane',de,Hazard,#3297f5,#4287f5,1,8.48098587248634e-09
