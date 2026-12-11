@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Tropensturm',de,Hazard,#5297f5,#4287d5,1,0.0592963547810511
 'Taifun',de,Hazard,#5287f5,#4287f5,1,0.0528571235119954
+'Tropensturm',de,Hazard,#5297f5,#4287d5,1,0.05055191656389344
 'Hurrikan',de,Hazard,#4287e5,#4287f5,1,0.0359222598293121
 'Wirbelsturm',de,Hazard,#3287e5,#4287f5,1,0.0315640951448387
 'Wirbelsturm Schäden',de,Impacts,#12a8e5,#02a7f5,1,0.0275572932716583
