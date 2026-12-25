@@ -10,6 +10,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hurrikan Ausläufer',de,Impacts,#12a7d5,#02a7f5,1,0.0017413083053169
 'Hurrikan Warnung',de,Mitigation,#b437cf,#b237ff,1,0.0012439238419837
 'Hurrikan Ozean',de,Causes,#b28765,#b28765,1,0.0009096458268498
-'Hurrikan Evakuierung',de,Mitigation,#a227ff,#b237ff,1,0.000109305851748
+'Hurrikan Evakuierung',de,Mitigation,#a227ff,#b237ff,1,9.29099739858e-05
 'Zyklon Windgeschwindigkeit',de,Hazard,#32a7f5,#4287c5,1,7.42317913993985e-05
 'Medicane',de,Hazard,#3297f5,#4287f5,1,4.427127631599572e-09
