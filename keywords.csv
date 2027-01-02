@@ -8,8 +8,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Tropischer Wirbelsturm',de,Hazard,#4297d5,#4287f5,1,0.0024440698241167
 'Wirbelsturm Tote',de,Impacts,#02a7f5,#02a7f5,1,0.0017886561029177
 'Hurrikan Ausläufer',de,Impacts,#12a7d5,#02a7f5,1,0.0014801120595193
-'Hurrikan Warnung',de,Mitigation,#b437cf,#b237ff,1,0.0012439238419837
+'Hurrikan Warnung',de,Mitigation,#b437cf,#b237ff,1,0.0010573352656861451
 'Hurrikan Ozean',de,Causes,#b28765,#b28765,1,0.0009096458268498
 'Hurrikan Evakuierung',de,Mitigation,#a227ff,#b237ff,1,7.897347788793e-05
-'Zyklon Windgeschwindigkeit',de,Hazard,#32a7f5,#4287c5,1,4.5587598893155604e-05
+'Zyklon Windgeschwindigkeit',de,Hazard,#32a7f5,#4287c5,1,4.55875988931556e-05
 'Medicane',de,Hazard,#3297f5,#4287f5,1,4.427127631599572e-09
